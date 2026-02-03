@@ -1,0 +1,7 @@
+.glass { background: rgba(15, 21, 24, 0.7); backdrop-filter: blur(12px); }
+.bg-gradient-dark { background: linear-gradient(180deg, #0B1012 0%, #070A0C 100%); }
+.custom-scrollbar::-webkit-scrollbar { width: 4px; height: 4px; }
+.custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+.custom-scrollbar::-webkit-scrollbar-thumb { background: #204b40; border-radius: 10px; }
+.sparkline-up { filter: drop-shadow(0 0 4px rgba(0, 230, 168, 0.3)); }
+.sparkline-down { filter: drop-shadow(0 0 4px rgba(239, 68, 68, 0.3)); }
